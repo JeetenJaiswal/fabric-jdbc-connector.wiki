@@ -31,7 +31,7 @@ git rebase master
  
 ### Run all unit tests and integration tests including the one you have written for newfeature
 ```mvn test
-mvn verify -P integration-tests
+mvn verify -P integration-test
 ```
  
 ### Create a pull request.
